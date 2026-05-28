@@ -1,0 +1,6 @@
+name: PierreFeuilleCiseaux
+description: Un plugin de jeu de pierre-feuille-ciseaux pour Minecraft
+version: 1.0-SNAPSHOT
+api-version: 26.1.2
+author: Nayz
+main: fr.nayz.game.Game
